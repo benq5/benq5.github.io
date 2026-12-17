@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久九精品豆花_手工豆花现做现卖_传统甜品豆花店</title>
+<meta name="description" content="久九精品豆花专注传统手工豆花，选用当季非转基因黄豆与山泉水点卤，现做现卖，提供原味豆花、焦糖豆花、芋圆豆花等甜品与门店加盟合作。">
+<meta name="keywords" content="久九精品豆花,手工豆花,传统甜品,豆花店,豆花加盟">
+<meta property="og:title" content="久九精品豆花_手工豆花现做现卖_传统甜品豆花店">
+<meta property="og:description" content="久九精品豆花坚持古法点卤与当天现做，12小时恒温凝固，入口即化的手工豆花，搭配古法红糖与当季芋圆。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --main:#1f7a6d;
+  --main-dark:#14564d;
+  --main-light:#e6f4f1;
+  --accent:#e0683c;
+  --accent-light:#fdeee7;
+  --ink:#1c2b2a;
+  --ink-2:#425553;
+  --line:#d5e3e0;
+  --bg:#f7fbfa;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(20,86,77,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .2vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+::selection{background:var(--main);color:#fff;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.04em;color:var(--main-dark);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:.65rem;
+  background:linear-gradient(135deg,var(--main),var(--main-dark));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 14px rgba(31,122,109,.28);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--main-light);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--main-dark);cursor:pointer;
+}
+.nav-links{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;margin-left:auto;flex-wrap:wrap;}
+.nav-links a{
+  display:block;padding:.45rem .75rem;border-radius:999px;font-size:.93rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--main-light);color:var(--main-dark);}
+.nav-links a.active{background:var(--main);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(224,104,60,.16),transparent 60%),
+    radial-gradient(700px 380px at 6% 110%,rgba(31,122,109,.20),transparent 62%),
+    linear-gradient(180deg,#eef8f6,#f7fbfa);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .85rem;font-size:.82rem;color:var(--main-dark);font-weight:600;
+  box-shadow:var(--shadow);
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:inline-block;}
+h1{
+  font-size:clamp(1.85rem,3.6vw,2.9rem);line-height:1.22;margin:.9rem 0 .8rem;
+  letter-spacing:.01em;color:var(--ink);
+}
+h1 .hl{color:var(--main-dark);position:relative;}
+h1 .hl::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;
+  background:rgba(224,104,60,.18);border-radius:4px;z-index:-1;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--main);color:#fff;box-shadow:0 10px 22px rgba(31,122,109,.28);}
+.btn-primary:hover{background:var(--main-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--main-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--main);color:var(--main-dark);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--main-dark);}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2);}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:24px;box-shadow:0 22px 50px rgba(20,86,77,.22);
+  border:6px solid #fff;
+}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.4rem;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  border-left:4px solid var(--accent);max-width:13rem;
+}
+.hero-badge strong{display:block;color:var(--ink);font-size:.95rem;}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.sec-head{max-width:62ch;margin-bottom:1.9rem;}
+.sec-tag{
+  font-size:.8rem;font-weight:800;letter-spacing:.18em;color:var(--accent);
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3;margin:.4rem 0 .6rem;color:var(--ink);}
+.sec-head p{color:var(--ink-2);margin:0;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* about cards */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 16px rgba(20,86,77,.06);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d8d3;}
+.card h3{font-size:1.06rem;margin:.7rem 0 .4rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.icon-box{
+  width:2.7rem;height:2.7rem;border-radius:.8rem;display:grid;place-items:center;
+  background:var(--main-light);color:var(--main-dark);font-size:1.25rem;font-weight:800;
+}
+
+/* menu filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark);}
+.chip[aria-pressed="true"]{background:var(--main);border-color:var(--main);color:#fff;font-weight:700;}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.2rem;}
+.menu-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.menu-item:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.menu-item figure{margin:0;position:relative;overflow:hidden;background:var(--main-light);}
+.menu-item figure img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .5s;}
+.menu-item:hover figure img{transform:scale(1.06);}
+.menu-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.menu-body h3{margin:0;font-size:1.02rem;}
+.menu-body p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.price{color:var(--accent);font-weight:800;font-size:1rem;}
+.menu-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.5rem;}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);font-weight:700;}
+.fav-btn{
+  border:none;background:transparent;cursor:pointer;font-size:1.05rem;color:var(--ink-2);
+  transition:transform .2s,color .2s;padding:.2rem;
+}
+.fav-btn:hover{transform:scale(1.2);}
+.fav-btn.faved{color:var(--accent);}
+.empty-note{color:var(--ink-2);font-size:.92rem;padding:1rem 0;display:none;}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center;}
+.story-grid img{border-radius:20px;box-shadow:var(--shadow);}
+.story-grid h2{margin-top:.2rem;}
+.story-grid p{color:var(--ink-2);}
+.timeline{list-style:none;margin:1.4rem 0 0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.1rem 1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-.42rem;top:.45rem;width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--main);box-shadow:0 0 0 4px var(--main-light);
+}
+.timeline strong{display:block;color:var(--main-dark);font-size:.95rem;}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:56rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--main-light);}
+.faq-q .mark{color:var(--main);font-weight:800;transition:transform .25s;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{padding:0 1.15rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-item.open .faq-a{max-height:20rem;padding:0 1.15rem 1.1rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.93rem;}
+
+/* join */
+.join-panel{
+  background:linear-gradient(120deg,var(--main-dark),var(--main));
+  border-radius:24px;color:#fff;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.join-panel h2{color:#fff;}
+.join-panel p{color:rgba(255,255,255,.88);}
+.join-panel ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem;}
+.join-panel li{padding-left:1.4rem;position:relative;color:rgba(255,255,255,.9);font-size:.94rem;}
+.join-panel li::before{content:"✓";position:absolute;left:0;color:#9fe0d3;font-weight:800;}
+.join-form{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  border-radius:18px;padding:1.2rem;display:grid;gap:.7rem;
+}
+.join-form input{
+  width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.95);font-size:.92rem;color:var(--ink);
+}
+.join-form label{font-size:.82rem;color:rgba(255,255,255,.85);}
+.join-form .btn{width:100%;background:#fff;color:var(--main-dark);}
+.join-form .btn:hover{background:#f0fbf8;color:var(--main-dark);}
+.form-msg{font-size:.85rem;color:#d9fff7;min-height:1.2em;}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.news-card time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.news-card h3{font-size:1rem;margin:.5rem 0 .4rem;}
+.news-card p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* footer */
+.site-footer{background:#12211f;color:#c9d8d5;padding:clamp(2rem,5vw,3rem) 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer p{font-size:.88rem;color:#a9bcb8;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.site-footer a{color:#c9d8d5;font-size:.88rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8fa5a1;
+}
+.footer-actions{display:flex;flex-wrap:wrap;gap:.5rem;}
+.mini-btn{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);color:#dbe8e6;
+  border-radius:999px;padding:.4rem .9rem;font-size:.8rem;cursor:pointer;transition:background .2s;
+}
+.mini-btn:hover{background:rgba(255,255,255,.2);color:#fff;}
+
+/* toast & buttons */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.2rem);
+  background:#12211f;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:100;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--main-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;transform:translateY(1rem);pointer-events:none;transition:all .25s;z-index:90;
+}
+#toTop.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+#toTop:hover{background:var(--main);color:#fff;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .story-grid{grid-template-columns:1fr;}
+  .join-panel{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:1rem;right:1rem;top:100%;
+    flex-direction:column;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.6rem;gap:.2rem;box-shadow:var(--shadow);
+    display:none;margin-left:0;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.6rem .9rem;border-radius:10px;}
+  .hero-stats{gap:1.1rem;}
+  .hero-badge{position:static;margin-top:1rem;max-width:none;}
+  .menu-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="久九精品豆花首页">
+      <span class="logo-mark" aria-hidden="true">久</span>
+      <span>久九精品豆花</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#menu">豆花系列</a></li>
+        <li><a href="#craft">工艺坚持</a></li>
+        <li><a href="#news">门店动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">合作加盟</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>当天现做 · 古法点卤 · 恒温凝固</span>
+        <h1 id="heroTitle">一碗<span class="hl">久九精品豆花</span>，把手工豆花的细腻留给每一天</h1>
+        <p class="lead">久九精品豆花坚持选用当季非转基因黄豆，配以山泉水浸泡研磨，以传统石膏点卤工艺慢凝成花。每一份豆花都在当天制作、当天售卖，搭配古法红糖、现煮芋圆与当季鲜果，带来柔软细腻、豆香清透的甜品体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#menu">查看豆花系列</a>
+          <a class="btn btn-ghost" href="#join">了解合作方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12小时</strong><span>黄豆浸泡与研磨节奏</span></div>
+          <div><strong>0添加</strong><span>不使用增稠与香精</span></div>
+          <div><strong>6家</strong><span>直营门店稳步拓展</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516684732162-798a0062be99?auto=format&fit=crop&w=900&q=80" alt="久九精品豆花门店内一碗刚出锅的手工豆花，表面细腻柔滑">
+        <div class="hero-badge">
+          <strong>今日现做</strong>
+          每日清晨现磨现点，售完即止，保证手工豆花的口感与新鲜度。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Brand Story</span>
+        <h2 id="aboutTitle">久九精品豆花，专注一件事：把豆花做好</h2>
+        <p>从一间街角小店开始，久九精品豆花始终围绕“豆香、细腻、新鲜”三个关键词打磨产品。我们相信，传统甜品不需要复杂修饰，只要原料干净、工艺扎实，一碗豆花就足以让人记住。</p>
+      </div>
+      <div class="about-grid">
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">豆</div>
+          <h3>当季黄豆原料</h3>
+          <p>每年根据产季筛选颗粒饱满的黄豆，入库前完成农残与水分检测，确保研磨出的豆浆清甜、豆香自然。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">卤</div>
+          <h3>古法点卤工艺</h3>
+          <p>沿用传统点卤手法，控制豆浆温度与点卤节奏，让手工豆花形成细密气孔，入口柔滑却不散。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">鲜</div>
+          <h3>当天现做现卖</h3>
+          <p>门店按销量分批次制作，上午与下午各有一次新鲜出炉，避免长时间存放影响豆花的风味与质感。</p>
+        </article>
+        <article class="card">
+          <div class="icon-box" aria-hidden="true">配</div>
+          <h3>搭配讲究分寸</h3>
+          <p>红糖、姜汁、芋圆、红豆均单独熬煮，甜度可调，既保留豆花本味，也让配料之间互不抢味。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="alt" aria-labelledby="menuTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Menu</span>
+        <h2 id="menuTitle">豆花系列与搭配，按口味自由筛选</h2>
+        <p>久九精品豆花的菜单不追求数量，而追求每一款都值得回头。点击下方标签，快速查看对应系列的手工豆花与配料组合。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="豆花系列筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="classic" aria-pressed="false">经典原味</button>
+        <button class="chip" data-filter="sweet" aria-pressed="false">古法甜味</button>
+        <button class="chip" data-filter="taro" aria-pressed="false">芋圆配料</button>
+        <button class="chip" data-filter="season" aria-pressed="false">当季限定</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <article class="menu-item" data-cat="classic">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80" alt="久九精品豆花经典原味豆花，白色豆花配少量糖水">
+          </figure>
+          <div class="menu-body">
+            <h3>经典原味豆花</h3>
+            <p>只取豆花本味，配一勺微甜糖水，最能感受手工豆花的细腻与豆香。</p>
+            <div class="menu-foot">
+              <span class="price">¥12</span>
+              <button class="like-btn" type="button" data-likes="128">♥ <span>128</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏经典原味豆花" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="sweet">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=80" alt="久九精品豆花古法红糖豆花，淋上深色红糖浆">
+          </figure>
+          <div class="menu-body">
+            <h3>古法红糖豆花</h3>
+            <p>红糖小火慢熬至微稠，带一点焦香，与温热豆花相遇后甜而不腻。</p>
+            <div class="menu-foot">
+              <span class="price">¥15</span>
+              <button class="like-btn" type="button" data-likes="216">♥ <span>216</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏古法红糖豆花" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="taro">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=700&q=80" alt="久九精品豆花芋圆豆花，碗中配有紫色芋圆与豆花">
+          </figure>
+          <div class="menu-body">
+            <h3>芋圆豆花</h3>
+            <p>手搓芋圆当天现煮，弹韧口感与软滑手工豆花形成层次，冷热皆宜。</p>
+            <div class="menu-foot">
+              <span class="price">¥18</span>
+              <button class="like-btn" type="button" data-likes="342">♥ <span>342</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏芋圆豆花" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="sweet">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=80" alt="久九精品豆花姜汁豆花，姜汁糖水热气腾腾">
+          </figure>
+          <div class="menu-body">
+            <h3>姜汁暖胃豆花</h3>
+            <p>老姜榨汁后与红糖同煮，冬季来一碗，暖意从舌尖缓缓散开。</p>
+            <div class="menu-foot">
+              <span class="price">¥16</span>
+              <button class="like-btn" type="button" data-likes="97">♥ <span>97</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏姜汁暖胃豆花" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="taro">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519676867240-f03562e64548?auto=format&fit=crop&w=700&q=80" alt="久九精品豆花红豆豆花，红豆颗粒饱满">
+          </figure>
+          <div class="menu-body">
+            <h3>红豆豆花</h3>
+            <p>红豆提前浸泡慢炖，保留完整颗粒与沙绵口感，甜度控制得恰到好处。</p>
+            <div class="menu-foot">
+              <span class="price">¥17</span>
+              <button class="like-btn" type="button" data-likes="184">♥ <span>184</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏红豆豆花" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="season">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=700&q=80" alt="久九精品豆花当季鲜果豆花，搭配时令水果切块">
+          </figure>
+          <div class="menu-body">
+            <h3>当季鲜果豆花</h3>
+            <p>随季节更换水果搭配，清爽果香衬托豆花清甜，适合午后慢慢品尝。</p>
+            <div class="menu-foot">
+              <span class="price">¥20</span>
+              <button class="like-btn" type="button" data-likes="263">♥ <span>263</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏当季鲜果豆花" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="season">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1559181567-c3190ca9959b?auto=format&fit=crop&w=700&q=80" alt="久九精品豆花桂花豆花，豆花表面撒有桂花">
+          </figure>
+          <div class="menu-body">
+            <h3>桂花蜜豆花</h3>
+            <p>干桂花低温焙香后调入蜂蜜，香气轻盈，适合偏爱清新口感的客人。</p>
+            <div class="menu-foot">
+              <span class="price">¥18</span>
+              <button class="like-btn" type="button" data-likes="141">♥ <span>141</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏桂花蜜豆花" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="classic">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=700&q=80" alt="久九精品豆花咸口豆花，配葱花与酱汁">
+          </figure>
+          <div class="menu-body">
+            <h3>咸口葱香豆花</h3>
+            <p>为偏爱咸口的客人准备，豆花配淡酱汁与葱花，简单却很有记忆点。</p>
+            <div class="menu-foot">
+              <span class="price">¥14</span>
+              <button class="like-btn" type="button" data-likes="112">♥ <span>112</span></button>
+              <button class="fav-btn" type="button" aria-label="收藏咸口葱香豆花" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">当前分类暂无豆花款，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap story-grid">
+      <div>
+        <span class="sec-tag">Craft</span>
+        <h2 id="craftTitle">从一颗黄豆到一碗豆花，共七道手工工序</h2>
+        <p>久九精品豆花把制作过程拆成七道固定工序：选豆、浸泡、研磨、过滤、煮浆、点卤、静置。每一道工序都有明确的时间与温度标准，但最后的判断仍然交给师傅的手感——这正是手工豆花与流水线产品的分界。</p>
+        <p>我们不以“快”为卖点。浸泡需要足够时间让豆子吸水充分，煮浆时既要熟透又不能糊底，点卤瞬间的节奏决定了豆花的孔隙密度。这些细节无法完全复制给机器，所以久九精品豆花选择把师傅留在厨房。</p>
+        <ul class="timeline">
+          <li><strong>选豆与浸泡</strong>颗粒饱满、色泽均匀，冷水浸泡至豆芯完全舒展。</li>
+          <li><strong>研磨与过滤</strong>低速研磨减少摩擦生热，滤浆更细，豆香更纯。</li>
+          <li><strong>煮浆与点卤</strong>煮透后控温点卤，静置凝固，形成细密柔滑的组织。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=80" alt="久九精品豆花后厨中师傅正在过滤豆浆，准备制作手工豆花">
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Store News</span>
+        <h2 id="newsTitle">门店动态与豆花小资讯</h2>
+        <p>关于久九精品豆花的门店更新、季节菜单与制作日常，我们把这些记录放在一起，方便老客人了解最新变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>冬季姜汁豆花与热饮同步上新</h3>
+          <p>随着气温下降，门店调整了豆花保温方式，姜汁与红糖系列改为热食为主，口感更为温润。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-15">2026年11月15日</time>
+          <h3>新一批当季黄豆完成入库检测</h3>
+          <p>本季黄豆水分与颗粒饱满度指标均达到内部标准，研磨出的豆浆甜感更明显，豆香也更集中。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>芋圆改为当天现煮，出品更弹韧</h3>
+          <p>门店将芋圆制作频率调整为营业前与午后各一次，减少存放时间，让每一份芋圆豆花保持弹韧口感。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-08">2026年10月8日</time>
+          <h3>会员手工豆花体验课持续开放</h3>
+          <p>每月的点卤体验课继续开放预约，参与者可以亲手完成一碗豆花，了解手工豆花从豆浆到成品的全过程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faqTitle">关于手工豆花的常见问题</h2>
+        <p>整理了一些顾客最常问到的问题，若仍有疑问，可通过页脚联系方式与门店沟通。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">久九精品豆花的豆花为什么每天限量？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>手工豆花需要经历浸泡、研磨、煮浆与静置凝固，流程时间较长。为了保证每一碗都是当天现做，门店按批次制作，售完后需要等待下一轮出锅，因此每日会有限量安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">豆花的甜度可以调整吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。久九精品豆花的糖水与配料均单独处理，点单时可以说明少糖或不加糖，原味豆花也支持只配少量糖水，保留豆香本身的味道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">外带豆花口感会受影响吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>门店外带会分开包装豆花与糖水、配料，避免长时间浸泡影响口感。建议在购买后两小时内食用，能更好地保留手工豆花的细腻质地。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否提供门店合作与培训？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>久九精品豆花开放小范围合作，包含产品培训、原料标准与门店运营建议。合作前会安排试做与流程沟通，帮助合作方理解手工豆花的关键控制点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">儿童和长辈适合吃豆花吗？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>手工豆花质地柔软、易于入口，适合多数人群。儿童与长辈可根据口味选择原味或芋圆等配料，建议控制糖水用量，更符合日常饮食习惯。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="join-panel">
+        <div>
+          <span class="sec-tag" style="color:#9fe0d3">Cooperation</span>
+          <h2 id="joinTitle">与久九精品豆花一起，把手作豆花带到更多街区</h2>
+          <p>我们寻找认同手工豆花价值的伙伴，共同经营一家干净、稳定、有温度的小店。久九精品豆花提供标准化原料、产品培训与出品流程指导，让手工豆花延续应有的质感。</p>
+          <ul>
+            <li>完整的手工豆花制作与出品培训</li>
+            <li>原料筛选标准与分批制作节奏建议</li>
+            <li>门店动线、设备配置与日常品控清单</li>
+            <li>菜单结构与季节新品更新支持</li>
+          </ul>
+        </div>
+        <form class="join-form" id="joinForm" novalidate>
+          <label for="jname">您的称呼</label>
+          <input id="jname" name="name" type="text" placeholder="请输入姓名" autocomplete="name">
+          <label for="jphone">联系方式</label>
+          <input id="jphone" name="phone" type="tel" placeholder="请输入手机号" autocomplete="tel">
+          <label for="jcity">意向城市</label>
+          <input id="jcity" name="city" type="text" placeholder="例如：杭州 · 西湖区" autocomplete="address-level2">
+          <button class="btn" type="submit">提交合作意向</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>久九精品豆花</h4>
+        <p>专注传统手工豆花，坚持当天现做与古法点卤，用一碗细腻豆花，陪伴街区里的日常时光。</p>
+        <p>营业时间：每日 09:00 — 21:00<br>咨询电话：0571-8888 6699</p>
+      </div>
+      <div>
+        <h4>品牌栏目</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#menu">豆花系列</a></li>
+          <li><a href="#craft">工艺坚持</a></li>
+          <li><a href="#news">门店动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>顾客服务</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">合作加盟</a></li>
+          <li><a href="#menu">甜度与配料说明</a></li>
+          <li><a href="#craft">豆花制作工序</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于豆花</h4>
+        <ul>
+          <li><a href="#craft">手工豆花与机制豆花区别</a></li>
+          <li><a href="#faq">豆花保存与食用建议</a></li>
+          <li><a href="#news">当季黄豆与原料</a></li>
+          <li><a href="#menu">豆花配料搭配方式</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久九精品豆花 · 手工豆花与传统甜品</span>
+      <div class="footer-actions">
+        <button class="mini-btn" type="button" id="copyLink">复制页面链接</button>
+        <button class="mini-btn" type="button" id="shareTip">分享给朋友</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"久九精品豆花",
+  "description":"久九精品豆花专注传统手工豆花，选用当季非转基因黄豆与山泉水点卤，现做现卖，提供原味豆花、焦糖豆花、芋圆豆花等甜品与门店合作。",
+  "servesCuisine":"传统甜品",
+  "priceRange":"¥12-¥20",
+  "telephone":"0571-88886699",
+  "openingHours":"Mo-Su 09:00-21:00",
+  "url":"https://www.jiujiu-douhua.example.com",
+  "address":{"@type":"PostalAddress","addressLocality":"杭州","addressRegion":"浙江","addressCountry":"CN"},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"1286"}
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#menuGrid .menu-item');
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      items.forEach(function(item){
+        var match = (f === 'all' || item.getAttribute('data-cat') === f);
+        item.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyNote.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'),10);
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        span.textContent = base + 1;
+        showToast('谢谢喜欢这款手工豆花');
+      }else{
+        span.textContent = base;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★' : '☆';
+      showToast(faved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 合作表单 */
+  var form = document.getElementById('joinForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('jname').value.trim();
+    var phone = document.getElementById('jphone').value.trim();
+    var city = document.getElementById('jcity').value.trim();
+    if(!name || !phone || !city){
+      msg.textContent = '请完整填写称呼、联系方式与意向城市。';
+      return;
+    }
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      msg.textContent = '请输入正确的 11 位手机号码。';
+      return;
+    }
+    msg.textContent = '已收到您的合作意向，我们会在两个工作日内与您联系。';
+    form.reset();
+    showToast('合作意向已提交');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('长按或使用浏览器分享按钮，把久九精品豆花推荐给朋友');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navAs = document.querySelectorAll('.nav-links a');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var id = en.target.getAttribute('id');
+        navAs.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
